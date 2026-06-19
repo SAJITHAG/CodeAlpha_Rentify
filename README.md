@@ -197,7 +197,6 @@ npm start
 - ❤️ Wishlist toggle
 - 📊 User rental dashboard (active / upcoming / history)
 - ⚙️ Admin panel (add/edit/delete products, update order status)
-- 📧 Booking confirmation email via Nodemailer
 - 📱 Fully responsive dark-theme UI
 
 ---
